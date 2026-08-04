@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Upgrade",
+    "slug": "dalvinmd",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0b0f19"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dalvinmd.upgrade"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0b0f19"
+      },
+      "package": "com.dalvinmd.upgrade"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "616a63a1-e74d-4946-8ccb-885f8dc3e074"
+      }
+    },
+    "owner": "dalvinmds-team"
+  }
+}

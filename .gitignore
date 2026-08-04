@@ -1,0 +1,15 @@
+# Dependencies and generated files
+**/node_modules/
+**/.expo/
+**/dist/
+**/build/
+**/.git.backup-before-root-repository/
+
+# Secrets and local configuration
+**/.env
+**/.env.*
+!**/.env.example
+
+# System and editor files
+.DS_Store
+*.log
